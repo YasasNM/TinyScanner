@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="14.0dip" android:paddingTop="20.0dip" android:paddingRight="10.0dip" android:paddingBottom="35.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="14.0dip" android:paddingEnd="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip">
+        <ImageView android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/upgradepro" android:layout_centerInParent="true" android:contentDescription="@null" />
+        <ImageView android:id="@id/newprolog" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/logo" android:contentDescription="@null" />
+        <TextView android:textSize="24.0sp" android:textColor="#ff26405e" android:id="@id/newprotext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/app_name" android:layout_toRightOf="@id/newprolog" android:layout_centerVertical="true" android:layout_marginStart="10.0dip" android:layout_toEndOf="@id/newprolog" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:src="@drawable/pr" android:layout_toRightOf="@id/newprotext" android:contentDescription="@null" android:layout_toEndOf="@id/newprotext" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/newpro_iap" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dip">
+        <ImageView android:id="@id/newgooglepro_iap_image" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/upgradeproiap_selector" android:layout_centerInParent="true" android:contentDescription="@null" />
+        <TextView android:enabled="false" android:textSize="14.0sp" android:textColor="#ffffffff" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/inapppurchase" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/newpro_app" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip">
+        <ImageView android:id="@id/newgooglepro_app_image" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/upgradeproiap_selector" android:layout_centerInParent="true" android:contentDescription="@null" />
+        <TextView android:enabled="false" android:textSize="14.0sp" android:textColor="#ffffffff" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/downloadproversion" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</LinearLayout>

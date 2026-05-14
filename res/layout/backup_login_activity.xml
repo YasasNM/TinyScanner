@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/whitebackcolor" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.Toolbar android:id="@id/backupdetail_toolbar" android:background="?colorPrimary" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" android:elevation="10.0dip" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="?toolbartheme" xmlns:app="http://schemas.android.com/apk/res-auto" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginTop="25.0dip" android:layout_marginRight="30.0dip" android:text="@string/setbackupspace" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycleview" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" />
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/continue_rl" android:layout_width="150.0dip" android:layout_height="40.0dip" android:layout_marginTop="30.0dip" android:layout_centerHorizontal="true">
+        <TextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/buyok" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</LinearLayout>

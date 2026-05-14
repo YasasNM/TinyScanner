@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/dialog_view" android:background="@drawable/backpro" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minWidth="152.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:layout_below="@id/messgae_tv" android:layout_centerHorizontal="true">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/tinypro" android:contentDescription="@null" />
+        <ImageView android:id="@id/img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/rotepro" android:contentDescription="@null" />
+    </RelativeLayout>
+    <TextView android:textColor="#ffffffff" android:gravity="center" android:id="@id/messgae_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="16.0dip" android:maxWidth="160.0dip" android:text="111122" android:layout_centerHorizontal="true" />
+</RelativeLayout>

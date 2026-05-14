@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.Toolbar android:id="@id/ocr_toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" android:elevation="10.0dip" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:subtitleTextAppearance="@style/Toolbar.subTitleText" app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" app:titleTextAppearance="@style/Toolbar.TitleText"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:gravity="left" android:id="@id/ocr_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="56.0dip" android:layout_above="@id/bottom_rl" android:layout_alignParentTop="true">
+        <androidx.core.widget.NestedScrollView android:id="@id/image_rl" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/imageView" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </androidx.core.widget.NestedScrollView>
+        <LinearLayout android:orientation="vertical" android:id="@id/text_lin" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="0.0" android:layout_alignParentBottom="true">
+            <RelativeLayout android:id="@id/show_rl" android:background="@color/newrateclick" android:layout_width="fill_parent" android:layout_height="24.0dip">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/camera_poll" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <androidx.core.widget.NestedScrollView android:id="@id/text_ns" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <EditText android:textSize="30.0sp" android:gravity="top" android:id="@id/ocrresult_tv" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            </androidx.core.widget.NestedScrollView>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/bottom_rl" android:background="@color/actionbarc" android:layout_width="fill_parent" android:layout_height="56.0dip" android:baselineAligned="false" android:layout_alignParentBottom="true">
+        <RelativeLayout android:id="@id/edit_ocr_view" android:background="?selectableItemBackground" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/edit_add_gallery1" android:layout_centerHorizontal="true" android:contentDescription="@string/desc" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/edit_ocr_reocr" android:background="?selectableItemBackground" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/edit_add_camera1" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:contentDescription="@string/desc" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/edit_ocr_copy" android:background="?selectableItemBackground" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/crop" android:layout_centerHorizontal="true" android:contentDescription="@string/desc" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/edit_ocr_share" android:background="?selectableItemBackground" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_action_share1" android:layout_centerHorizontal="true" android:contentDescription="@string/desc" />
+        </RelativeLayout>
+    </LinearLayout>
+    <ProgressBar android:id="@id/reocr_pb" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+</RelativeLayout>

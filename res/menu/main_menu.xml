@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/toolbar_christmas" android:id="@id/action_showchristmas" android:orderInCategory="90" android:title="" app:showAsAction="always" />
+    <item android:icon="@drawable/toolbar_special" android:id="@id/action_showsale" android:orderInCategory="90" android:title="" app:showAsAction="always" />
+    <item android:icon="@drawable/fax_click" android:id="@id/action_faxlink" android:orderInCategory="90" android:title="Fax" app:showAsAction="always" />
+    <item android:icon="@drawable/main_search" android:id="@id/action_search" android:orderInCategory="90" android:title="Search" app:showAsAction="always" />
+    <item android:icon="@drawable/main_createfolder" android:id="@id/action_newfolder_pad" android:orderInCategory="90" android:title="@string/newfolder" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_share1" android:id="@id/action_share" android:orderInCategory="90" android:title="@string/share" app:showAsAction="always" />
+    <item android:icon="@drawable/document_move_in" android:id="@id/action_movein" android:orderInCategory="90" android:title="@string/move" app:showAsAction="always" />
+    <item android:icon="@drawable/hebing" android:id="@id/action_merger" android:orderInCategory="90" android:title="@string/merge" app:showAsAction="always" />
+    <item android:icon="@drawable/main_editname" android:id="@id/action_rename" android:orderInCategory="90" android:title="@string/rename" app:showAsAction="always" />
+    <item android:icon="@drawable/delete" android:id="@id/action_delete" android:orderInCategory="90" android:title="@string/delete" app:showAsAction="always" />
+    <item android:id="@id/action_newfodler" android:orderInCategory="100" android:title="@string/newfolder" app:showAsAction="never" />
+    <item android:id="@id/action_gridview" android:orderInCategory="100" android:title="@string/gridview" app:showAsAction="never" />
+    <item android:id="@id/action_listview" android:orderInCategory="100" android:title="@string/listview" app:showAsAction="never" />
+    <item android:id="@id/action_sortby" android:orderInCategory="100" android:title="@string/sortby" app:showAsAction="never" />
+    <item android:id="@id/action_select" android:orderInCategory="100" android:title="@string/select_more" app:showAsAction="never" />
+    <item android:id="@id/action_settings" android:orderInCategory="100" android:title="@string/menu_settings" app:showAsAction="never" />
+    <item android:id="@id/action_removeads" android:orderInCategory="100" android:title="@string/removeads" app:showAsAction="never" />
+    <item android:id="@id/action_shareapp" android:orderInCategory="100" android:title="@string/shareapp" app:showAsAction="never" />
+</menu>

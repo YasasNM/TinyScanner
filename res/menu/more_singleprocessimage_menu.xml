@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/more_clipping" android:id="@id/action_more_singleprocess_clipping" android:visible="false" android:orderInCategory="90" android:title="Clipping" app:showAsAction="always" />
+    <item android:icon="@drawable/delete" android:id="@id/action_more_singleprocess_delete" android:orderInCategory="90" android:title="Delete" app:showAsAction="always" />
+</menu>

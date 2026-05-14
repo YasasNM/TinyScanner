@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="300.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/photo_item_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:src="@drawable/delete_red" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:contentDescription="@string/desc" />
+    <RelativeLayout android:id="@id/photo_item_rl" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/photo_item_move" android:layout_toRightOf="@id/photo_item_delete">
+        <RelativeLayout android:id="@id/photo_item_rl2" android:background="@drawable/drag_click_selector" android:padding="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:id="@id/photo_item_photo" android:visibility="gone" android:layout_width="194.0dip" android:layout_height="142.0dip" android:scaleType="fitXY" android:contentDescription="@string/desc" />
+            <ImageView android:id="@id/photo_item_photo2" android:visibility="gone" android:layout_width="142.0dip" android:layout_height="194.0dip" android:scaleType="fitXY" android:contentDescription="@string/desc" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <ImageView android:id="@id/photo_item_move" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.0dip" android:src="@drawable/edit_sortby" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/desc" />
+</RelativeLayout>

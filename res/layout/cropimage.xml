@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="?backtheme" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <RelativeLayout android:id="@id/size_rl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="18.0sp" android:textColor="?textcolorwhite" android:id="@id/detect_sizeText" android:paddingLeft="15.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:text="@string/a4" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:src="@drawable/size_down" android:layout_toRightOf="@id/detect_sizeText" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/detect_image_layout" android:background="?backtheme" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="56.0dip" android:layout_marginBottom="56.0dip" />
+    <com.appxy.views.MyShadoContainer android:id="@id/bottom_rl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="-5.0dip" android:layout_marginRight="-5.0dip" android:layout_marginBottom="-5.0dip" android:layout_alignParentBottom="true" app:containerCornerRadius="5.0dip" app:containerDeltaLength="5.0dip" app:containerShadowRadius="5.0dip" app:enable="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/line_tv" android:background="?linecolor" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_above="@id/detect_layout" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/detect_layout" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_alignParentBottom="true">
+                <ImageView android:id="@id/cropimage_cancel" android:background="?android:selectableItemBackground" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/cancel" android:layout_weight="1.0" android:layout_centerVertical="true" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/detect_rotateleft" android:background="?android:selectableItemBackground" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/imagerorateleft" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/detect_rotateright" android:background="?android:selectableItemBackground" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/imagerorateright" android:layout_weight="1.0" android:layout_centerInParent="true" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/detect_full" android:background="?android:selectableItemBackground" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/full_open" android:layout_weight="1.0" />
+                <ImageView android:id="@id/detect_save" android:background="?android:selectableItemBackground" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/save" android:layout_weight="1.0" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.appxy.views.MyShadoContainer>
+</RelativeLayout>

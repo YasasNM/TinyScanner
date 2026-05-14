@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/sharestring" android:orderInCategory="90" android:title="@string/sharestring" app:showAsAction="always" />
+    <item android:id="@id/sharetxt" android:orderInCategory="90" android:title="@string/sharetxt" app:showAsAction="always" />
+    <item android:id="@id/shareword" android:orderInCategory="90" android:title="@string/shareword" app:showAsAction="always" />
+</menu>

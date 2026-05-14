@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?iapback3" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="?backtheme" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/bottom_rl" android:layout_alignParentTop="true">
+        <RelativeLayout android:background="?backtheme" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/cancel_rl" android:background="?selectableItemBackground" android:layout_width="56.0dip" android:layout_height="56.0dip">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_action_cancel" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <TextView android:textSize="15.0sp" android:textColor="?textcolorwhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:text="@string/upgradeto" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="20.0sp" android:textColor="?textcolorwhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="44.0dip" android:text="@string/premiumplan" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <com.google.android.material.tabs.TabLayout android:id="@id/tablayout" android:background="?backtheme" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginTop="13.0dip" app:tabGravity="fill" app:tabIndicatorColor="?specialcolor" app:tabIndicatorHeight="3.0dip" app:tabMaxWidth="0.0dip" app:tabMode="fixed" app:tabSelectedTextColor="?specialcolor" app:tabTextColor="?textcolorwhite" />
+        <androidx.viewpager.widget.ViewPager android:id="@id/viewpager" android:background="?iapback3" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/bottom_rl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/ocr_buy_rl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="8.0dip">
+            <RelativeLayout android:id="@id/month_rl" android:layout_width="fill_parent" android:layout_height="72.0dip" android:layout_marginRight="4.0dip">
+                <TextView android:textSize="20.0sp" android:textColor="@color/white" android:id="@id/month_money_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_centerVertical="true" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/alphawhite1" android:gravity="center|right" android:id="@id/month_trial_tv" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="16.0dip" android:text="@string/freetrial" android:maxLines="1" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:autoSizeMaxTextSize="14.0sp" app:autoSizeMinTextSize="5.0sp" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                <RelativeLayout android:id="@id/year_rl" android:layout_width="fill_parent" android:layout_height="72.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="4.0dip">
+                    <TextView android:textSize="20.0sp" android:textColor="@color/white" android:id="@id/year_money_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_centerVertical="true" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/alphawhite1" android:gravity="center|right" android:id="@id/year_trial_tv" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="16.0dip" android:text="@string/freetrial" android:maxLines="1" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:autoSizeMaxTextSize="14.0sp" app:autoSizeMinTextSize="5.0sp" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/save_rl" android:background="@drawable/ocriap" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/iapback2" android:id="@id/save_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </RelativeLayout>
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/buy_lin" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textColor="?textcolorwhite3" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tip_tv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="16.0dip" android:text="@string/subscriptiontip1" />
+            <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/buy_rl" android:background="@drawable/accept_seletecd_drawable" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="36.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="36.0dip">
+                <TextView android:textSize="18.0sp" android:textColor="@color/white" android:id="@id/buy_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/buyok" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <TextView android:textSize="13.0sp" android:textColor="?textcolorwhite3" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/bottom_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="13.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="18.0dip" android:text="@string/subscriptiontip2" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="16.0dip">
+        <TextView android:textSize="20.0sp" android:textColor="?textcolorwhite" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/subtip1" />
+        <TextView android:textSize="16.0sp" android:textColor="?textcolorwhite3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/subtip2" />
+        <TextView android:textSize="16.0sp" android:textColor="?textcolorwhite3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/subtip3" />
+        <TextView android:textSize="18.0sp" android:textColor="?textcolorwhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:text="@string/subtip4" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/iap_smallocr" android:layout_centerVertical="true" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/iapocrcolor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="36.0dip" android:layout_marginRight="16.0dip" android:text="@string/subtip5" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <TextView android:textSize="14.0sp" android:textColor="?textcolorwhite3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="52.0dip" android:layout_marginTop="0.0dip" android:layout_marginRight="16.0dip" android:text="@string/ocrtip1" />
+        <TextView android:textSize="14.0sp" android:textColor="?textcolorwhite3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="52.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="16.0dip" android:text="@string/ocrtip2" />
+        <TextView android:textSize="14.0sp" android:textColor="?textcolorwhite3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="52.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="16.0dip" android:text="@string/ocrtip3" />
+        <TextView android:textSize="14.0sp" android:textColor="?textcolorwhite3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="52.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="16.0dip" android:text="@string/ocrtip4" />
+        <TextView android:textSize="14.0sp" android:textColor="?textcolorwhite3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="52.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="16.0dip" android:text="@string/ocrtip5" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginLeft="16.0dip">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/iap_more" android:layout_centerVertical="true" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/native_ads_backgroud" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="36.0dip" android:layout_marginRight="16.0dip" android:text="@string/subtip6" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <RelativeLayout android:id="@id/keep_rl" android:background="@drawable/accept_seletecd_drawable" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="36.0dip" android:layout_marginRight="36.0dip" android:layout_marginBottom="16.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <TextView android:textSize="18.0sp" android:textColor="@color/alphawhite1" android:id="@id/keep_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subtip8" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/learn_rl" android:background="@drawable/accept_seletecd_drawable" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="36.0dip" android:layout_marginRight="36.0dip" android:layout_marginBottom="16.0dip" android:layout_above="@id/keep_rl">
+        <TextView android:textSize="18.0sp" android:textColor="@color/white" android:id="@id/textview_page_accept" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subtip7" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/cancel_rl" android:background="?selectableItemBackground" android:layout_width="56.0dip" android:layout_height="56.0dip">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_action_cancel" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</RelativeLayout>

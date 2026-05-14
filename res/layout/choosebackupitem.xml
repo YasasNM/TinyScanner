@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/item_rl" android:layout_width="fill_parent" android:layout_height="72.0dip">
+        <ImageView android:id="@id/logo_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:src="@drawable/add_google_drive" android:layout_centerVertical="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/iconcolorwhite" android:id="@id/name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:text="@string/googledrive" android:layout_toRightOf="@id/logo_iv" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/choose_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15.0dip" android:src="@drawable/clloudchoose" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <TextView android:background="@color/linecolorwhite" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="30.0dip" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</RelativeLayout>

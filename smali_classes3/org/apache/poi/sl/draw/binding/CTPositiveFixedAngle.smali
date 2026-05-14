@@ -1,0 +1,61 @@
+.class public Lorg/apache/poi/sl/draw/binding/CTPositiveFixedAngle;
+.super Ljava/lang/Object;
+.source "CTPositiveFixedAngle.java"
+
+
+# annotations
+.annotation runtime Ljavax/xml/bind/annotation/XmlAccessorType;
+    value = .enum Ljavax/xml/bind/annotation/XmlAccessType;->FIELD:Ljavax/xml/bind/annotation/XmlAccessType;
+.end annotation
+
+.annotation runtime Ljavax/xml/bind/annotation/XmlType;
+    name = "CT_PositiveFixedAngle"
+.end annotation
+
+
+# instance fields
+.field protected val:I
+    .annotation runtime Ljavax/xml/bind/annotation/XmlAttribute;
+        name = "val"
+        required = true
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getVal()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lorg/apache/poi/sl/draw/binding/CTPositiveFixedAngle;->val:I
+
+    return v0
+.end method
+
+.method public isSetVal()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public setVal(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lorg/apache/poi/sl/draw/binding/CTPositiveFixedAngle;->val:I
+
+    return-void
+.end method

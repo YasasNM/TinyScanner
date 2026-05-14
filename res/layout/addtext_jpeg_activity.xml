@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.Toolbar android:id="@id/addtext_jpg_toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" android:elevation="4.0dip" app:contentInsetStart="0.0dip" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />
+    <RelativeLayout android:id="@id/addtext_relativelayout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="128.0dip" android:layout_below="@id/addtext_jpg_toolbar">
+        <ImageView android:id="@id/addtext_imageview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="128.0dip" android:layout_alignParentBottom="true">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginBottom="64.0dip" android:baselineAligned="false" android:layout_alignParentBottom="true">
+            <ImageView android:id="@id/addtext_imageview_color1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_weight="1.0" />
+            <ImageView android:id="@id/addtext_imageview_color2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_weight="1.0" />
+            <ImageView android:id="@id/addtext_imageview_color3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_weight="1.0" />
+            <ImageView android:id="@id/addtext_imageview_color4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_weight="1.0" />
+            <ImageView android:id="@id/addtext_imageview_color5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_weight="1.0" />
+            <ImageView android:id="@id/addtext_imageview_color6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_weight="1.0" />
+            <ImageView android:id="@id/addtext_imageview_color7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_alignParentBottom="true">
+            <ImageView android:id="@id/addtext_imageview1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_weight="1.0" />
+            <ImageView android:id="@id/addtext_imageview2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_weight="1.0" />
+            <ImageView android:id="@id/addtext_imageview3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_weight="1.0" />
+            <ImageView android:id="@id/addtext_imageview4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

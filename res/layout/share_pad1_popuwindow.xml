@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?popupback" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="?popupback" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="56.0dip">
+            <TextView android:textSize="15.0sp" android:textColor="?textcolorwhite" android:gravity="center_vertical" android:id="@id/popu_textview1" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="15.0dip" android:text="@string/Exportas" android:layout_alignParentLeft="true" />
+            <RadioGroup android:orientation="horizontal" android:id="@id/popu_radiogroup" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="25.0dip" android:layout_toRightOf="@id/popu_textview1">
+                <RadioButton android:textColor="?textcolorwhite" android:gravity="center_vertical" android:id="@id/popu_radiobutton_pdf" android:layout_width="wrap_content" android:layout_height="fill_parent" android:checked="true" android:text="PDF" />
+                <RadioButton android:textColor="?textcolorwhite" android:gravity="center_vertical" android:id="@id/popu_radiobutton_jpg" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:checked="false" android:text="JPG" />
+                <RadioButton android:textColor="?textcolorwhite" android:gravity="center_vertical" android:id="@id/popu_radiobutton_txt" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:checked="false" android:text="TXT" />
+                <RadioButton android:textColor="?textcolorwhite" android:gravity="center_vertical" android:id="@id/popu_radiobutton_word" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:checked="false" android:text="@string/wordtype" />
+            </RadioGroup>
+            <RelativeLayout android:id="@id/setting_rl" android:background="?selectableItemBackground" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_alignParentRight="true">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/cloudsetting" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <TextView android:background="?popupline" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <com.appxy.views.HorizontalListView android:layout_gravity="center" android:id="@id/pad_listview1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="136.0dip" />
+        <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center" android:id="@id/listview1" android:layout_width="fill_parent" android:layout_height="136.0dip" />
+        <TextView android:background="?popupline" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center" android:id="@id/listview2" android:layout_width="fill_parent" android:layout_height="136.0dip" />
+        <com.appxy.views.HorizontalListView android:layout_gravity="center" android:id="@id/pad_listview2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="136.0dip" />
+        <TextView android:background="?popupline" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    </LinearLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="112.0dip">
+        <TextView android:textSize="20.0sp" android:textColor="?textcolorwhite" android:gravity="center_vertical" android:id="@id/filesize_tv" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="30.0dip" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="20.0sp" android:textColor="?textcolorwhite" android:gravity="center" android:id="@id/filesize_size" android:background="@drawable/filesizekpad_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="30.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@null" />
+    </RelativeLayout>
+</LinearLayout>

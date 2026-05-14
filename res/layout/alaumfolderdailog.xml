@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.appxy.views.RadiusCardView android:layout_width="fill_parent" android:layout_height="wrap_content" app:rcv_topLeftRadiu="12.0dip" app:rcv_topRightRadiu="12.0dip">
+        <LinearLayout android:orientation="vertical" android:id="@id/linearlayout" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyleview" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+        </LinearLayout>
+    </com.appxy.views.RadiusCardView>
+</RelativeLayout>

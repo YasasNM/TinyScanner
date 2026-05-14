@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycleview" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="vertical" android:id="@id/buy_lin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dip">
+                <TextView android:textSize="12.0sp" android:textColor="?textcolorwhite3" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tip_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="16.0dip" android:text="@string/ontimepurchase" />
+                <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/buy_rl" android:background="@drawable/accept_seletecd_drawable" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="36.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="36.0dip">
+                    <TextView android:textSize="18.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/buy_tv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:text="@string/buyok" android:maxLines="1" android:layout_centerInParent="true" app:autoSizeMaxTextSize="18.0sp" app:autoSizeMinTextSize="12.0sp" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform" />
+                </RelativeLayout>
+                <TextView android:textSize="13.0sp" android:textColor="?textcolorwhite3" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/bottom_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="13.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="18.0dip" android:text="@string/onetimepurchasetip" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

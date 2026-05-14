@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/topimageview" android:background="@drawable/popupwindow_down" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/bottomimageview" android:background="@drawable/popupwindow_down" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/content_lin" android:layout_centerHorizontal="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/content_lin" android:background="@drawable/popupwindow_contentback" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_below="@id/topimageview">
+        <RelativeLayout android:id="@id/cha_rl" android:background="?selectableItemBackground" android:layout_width="50.0dip" android:layout_height="fill_parent">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/type_cancel" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/dian_rl" android:background="?selectableItemBackground" android:layout_width="50.0dip" android:layout_height="fill_parent">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/type_check" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/gou_rl" android:background="?selectableItemBackground" android:layout_width="50.0dip" android:layout_height="fill_parent">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/type_gou" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

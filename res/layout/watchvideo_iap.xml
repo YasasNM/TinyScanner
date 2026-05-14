@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/watchvideo_bg_imageview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/wacthvideo_bg" android:layout_centerHorizontal="true" />
+        <LinearLayout android:orientation="vertical" android:background="#ffe6ebf2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/watchvideo_bg_imageview" android:layout_alignLeft="@id/watchvideo_bg_imageview" android:layout_alignRight="@id/watchvideo_bg_imageview">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="22.0sp" android:textColor="#ff153d69" android:id="@id/watchvideo_title_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:text="@string/youreachedsharinglimit" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="15.0sp" android:textColor="#ff4e5b69" android:id="@id/watchvideo_content_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="25.0dip" android:layout_marginRight="25.0dip" android:text="@string/scanextra3sans" android:layout_below="@id/watchvideo_title_textview" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/watchvideo_wacthvideo_relativelayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dip">
+                <TextView android:textSize="15.0sp" android:textColor="#ff153d69" android:gravity="center" android:background="@drawable/wacthvideo_button_ripple1" android:layout_width="250.0dip" android:layout_height="36.0dip" android:text="@string/watchavideo" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/watchvideo_iap_relativelayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="35.0dip">
+                <TextView android:textSize="15.0sp" android:textColor="#ffffffff" android:gravity="center" android:background="@drawable/wacthvideo_button_ripple" android:layout_width="250.0dip" android:layout_height="36.0dip" android:text="@string/inapppurchase" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

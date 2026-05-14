@@ -1,0 +1,833 @@
+.class public Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;
+.super Lorg/apache/xmlbeans/impl/values/XmlComplexContentImpl;
+
+# interfaces
+.implements Lorg/openxmlformats/schemas/drawingml/x2006/main/CTCell3D;
+
+
+# static fields
+.field private static final BEVEL$0:Lf/b/a/b;
+
+.field private static final EXTLST$4:Lf/b/a/b;
+
+.field private static final LIGHTRIG$2:Lf/b/a/b;
+
+.field private static final PRSTMATERIAL$6:Lf/b/a/b;
+
+.field private static final serialVersionUID:J = 0x1L
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v1, "http://schemas.openxmlformats.org/drawingml/2006/main"
+
+    const-string v2, "bevel"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->BEVEL$0:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "lightRig"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->LIGHTRIG$2:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "extLst"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->EXTLST$4:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v1, ""
+
+    const-string v2, "prstMaterial"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->PRSTMATERIAL$6:Lf/b/a/b;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lorg/apache/xmlbeans/SchemaType;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lorg/apache/xmlbeans/impl/values/XmlComplexContentImpl;-><init>(Lorg/apache/xmlbeans/SchemaType;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public addNewBevel()Lorg/openxmlformats/schemas/drawingml/x2006/main/CTBevel;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->BEVEL$0:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_element_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/CTBevel;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public addNewExtLst()Lorg/openxmlformats/schemas/drawingml/x2006/main/CTOfficeArtExtensionList;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->EXTLST$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_element_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/CTOfficeArtExtensionList;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public addNewLightRig()Lorg/openxmlformats/schemas/drawingml/x2006/main/CTLightRig;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->LIGHTRIG$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_element_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/CTLightRig;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getBevel()Lorg/openxmlformats/schemas/drawingml/x2006/main/CTBevel;
+    .locals 4
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->BEVEL$0:Lf/b/a/b;
+
+    const/4 v3, 0x0
+
+    invoke-interface {v1, v2, v3}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_element_user(Lf/b/a/b;I)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/CTBevel;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getExtLst()Lorg/openxmlformats/schemas/drawingml/x2006/main/CTOfficeArtExtensionList;
+    .locals 4
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->EXTLST$4:Lf/b/a/b;
+
+    const/4 v3, 0x0
+
+    invoke-interface {v1, v2, v3}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_element_user(Lf/b/a/b;I)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/CTOfficeArtExtensionList;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getLightRig()Lorg/openxmlformats/schemas/drawingml/x2006/main/CTLightRig;
+    .locals 4
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->LIGHTRIG$2:Lf/b/a/b;
+
+    const/4 v3, 0x0
+
+    invoke-interface {v1, v2, v3}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_element_user(Lf/b/a/b;I)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/CTLightRig;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getPrstMaterial()Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetMaterialType$Enum;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->PRSTMATERIAL$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    if-nez v1, :cond_1
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_1
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getEnumValue()Lorg/apache/xmlbeans/StringEnumAbstractBase;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetMaterialType$Enum;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetExtLst()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->EXTLST$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->count_elements(Lf/b/a/b;)I
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetLightRig()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->LIGHTRIG$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->count_elements(Lf/b/a/b;)I
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetPrstMaterial()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->PRSTMATERIAL$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public setBevel(Lorg/openxmlformats/schemas/drawingml/x2006/main/CTBevel;)V
+    .locals 3
+
+    sget-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->BEVEL$0:Lf/b/a/b;
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p0, p1, v0, v1, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->generatedSetterHelperImpl(Lorg/apache/xmlbeans/XmlObject;Lf/b/a/b;IS)Lorg/apache/xmlbeans/XmlObject;
+
+    return-void
+.end method
+
+.method public setExtLst(Lorg/openxmlformats/schemas/drawingml/x2006/main/CTOfficeArtExtensionList;)V
+    .locals 3
+
+    sget-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->EXTLST$4:Lf/b/a/b;
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p0, p1, v0, v1, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->generatedSetterHelperImpl(Lorg/apache/xmlbeans/XmlObject;Lf/b/a/b;IS)Lorg/apache/xmlbeans/XmlObject;
+
+    return-void
+.end method
+
+.method public setLightRig(Lorg/openxmlformats/schemas/drawingml/x2006/main/CTLightRig;)V
+    .locals 3
+
+    sget-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->LIGHTRIG$2:Lf/b/a/b;
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p0, p1, v0, v1, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->generatedSetterHelperImpl(Lorg/apache/xmlbeans/XmlObject;Lf/b/a/b;IS)Lorg/apache/xmlbeans/XmlObject;
+
+    return-void
+.end method
+
+.method public setPrstMaterial(Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetMaterialType$Enum;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->PRSTMATERIAL$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setEnumValue(Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public unsetExtLst()V
+    .locals 4
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->EXTLST$4:Lf/b/a/b;
+
+    const/4 v3, 0x0
+
+    invoke-interface {v1, v2, v3}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_element(Lf/b/a/b;I)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetLightRig()V
+    .locals 4
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->LIGHTRIG$2:Lf/b/a/b;
+
+    const/4 v3, 0x0
+
+    invoke-interface {v1, v2, v3}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_element(Lf/b/a/b;I)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetPrstMaterial()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->PRSTMATERIAL$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetPrstMaterial()Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetMaterialType;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->PRSTMATERIAL$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetMaterialType;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetMaterialType;
+
+    :cond_0
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xsetPrstMaterial(Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetMaterialType;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTCell3DImpl;->PRSTMATERIAL$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetMaterialType;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STPresetMaterialType;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method

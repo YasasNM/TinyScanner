@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:plus="http://schemas.android.com/apk/lib/com.google.android.gms.plus">
+    <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:background="#ff227cc2" android:paddingLeft="15.0dip" android:paddingTop="21.0dip" android:paddingRight="15.0dip" android:paddingBottom="18.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/newplas" />
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/df" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="38.0dip" android:layout_marginBottom="20.0dip">
+        <com.google.android.gms.plus.PlusOneButton android:id="@id/plus_one_standard_ann_button" android:layout_width="wrap_content" android:layout_height="wrap_content" plus:annotation="inline" plus:size="standard" />
+    </LinearLayout>
+    <LinearLayout android:gravity="right" android:layout_gravity="right" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip">
+        <Button android:textSize="15.0sp" android:textColor="#ff5588ff" android:id="@id/newpluscancel" android:background="@drawable/rateclick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:text="@string/cancel" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/iapback" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="15.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="138.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip">
+            <LinearLayout android:orientation="vertical" android:id="@id/linearlayout_titel1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/permission_blue" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t1" />
+                <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/page_t3" />
+            </LinearLayout>
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/permission_blue" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="5.0dip" android:text="@string/page_t21" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t22" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t23" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/permission2_tv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/page_t24" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t25" />
+            <LinearLayout android:orientation="vertical" android:id="@id/notification_lin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+                <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t33" />
+                <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t34" />
+            </LinearLayout>
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/permission_blue" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="5.0dip" android:text="@string/page_t2" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t4" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t5" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t6" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/page_t7" />
+            <TextView android:textSize="14.0sp" android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t8" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t9" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t10" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/page_t11" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t13" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/page_t29" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t30" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/page_t31" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t32" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/page_t14" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t15" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t16" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/page_t17" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t18" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t19" />
+            <TextView android:textColor="#bfffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/page_t20" />
+        </LinearLayout>
+    </ScrollView>
+    <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="138.0dip" android:layout_alignParentBottom="true">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:layout_above="@id/textview_page_accept">
+            <TextView android:textColor="#bfffffff" android:id="@id/textview_paget26" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="25.0dip" android:layout_marginRight="25.0dip" android:text="@string/page_t26" />
+        </RelativeLayout>
+        <TextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/textview_page_accept" android:background="@drawable/accept_page_bg" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="36.0dip" android:layout_marginRight="36.0dip" android:text="@string/page_t27" android:layout_above="@id/textview_page_deny" />
+        <TextView android:textSize="15.0sp" android:textColor="#ff4ea9fe" android:gravity="center" android:id="@id/textview_page_deny" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="36.0dip" android:layout_marginRight="36.0dip" android:text="@string/page_t28" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</RelativeLayout>

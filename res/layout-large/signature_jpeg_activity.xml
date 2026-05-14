@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="?backtheme" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/signature_jpg_toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" android:elevation="4.0dip" app:contentInsetStart="0.0dip" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="?toolbartheme"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />
+    <RelativeLayout android:id="@id/add_signlogo_relativelayout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="72.0dip" android:layout_below="@id/signature_jpg_toolbar">
+        <ImageView android:id="@id/imagesign_imageview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.appxy.views.SingleTouchView1 android:id="@id/singletouchView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:controlLocation="right_bottom" app:controlLocation1="right_top" app:frameColor="@color/signature_xiankuang" app:scale="1.0" xmlns:app="http://schemas.android.com/apk/res-auto" />
+        <com.appxy.views.SingleTouchView2 android:id="@id/singletouchView2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:controlLocation="right_bottom" app:controlLocation1="right_top" app:frameColor="@color/signature_xiankuang" app:scale="1.0" xmlns:app="http://schemas.android.com/apk/res-auto" />
+        <com.appxy.views.SingleTouchView3 android:id="@id/singletouchView3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:controlLocation="right_bottom" app:controlLocation1="right_top" app:frameColor="@color/signature_xiankuang" app:scale="1.0" xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </RelativeLayout>
+    <com.appxy.views.MyShadoContainer android:id="@id/bottom_rl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="-5.0dip" android:layout_marginRight="-5.0dip" android:layout_marginBottom="-5.0dip" android:layout_alignParentBottom="true" app:containerCornerRadius="5.0dip" app:containerDeltaLength="5.0dip" app:containerShadowRadius="5.0dip" app:enable="true">
+        <LinearLayout android:orientation="vertical" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:background="?linecolor" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_alignParentBottom="true" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/addsignature_imageview_color_linearlayout" android:background="?colorPrimary" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="72.0dip" android:baselineAligned="false" android:layout_alignParentBottom="true">
+                <ImageView android:id="@id/addsignature_imageview_color1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sign_color1_sel" android:layout_weight="1.0" />
+                <ImageView android:id="@id/addsignature_imageview_color2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sign_color2" android:layout_weight="1.0" />
+                <ImageView android:id="@id/addsignature_imageview_color3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sign_color3" android:layout_weight="1.0" />
+                <ImageView android:id="@id/addsignature_imageview_color4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sign_color4" android:layout_weight="1.0" />
+                <ImageView android:id="@id/addsignature_imageview_color5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sign_color5" android:layout_weight="1.0" />
+                <ImageView android:id="@id/addsignature_imageview_color6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sign_color6" android:layout_weight="1.0" />
+                <ImageView android:id="@id/addsignature_imageview_color7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sign_color7" android:layout_weight="1.0" />
+            </LinearLayout>
+            <RelativeLayout android:id="@id/signature_horizontal_relativelayout" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="72.0dip" android:layout_alignParentBottom="true">
+                <ImageView android:id="@id/add_signature_imageview" android:background="?selectableItemBackground" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/add_signature" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                <com.appxy.views.HorizontalListView android:id="@id/signature_horizontal_listview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:layout_toRightOf="@id/add_signature_imageview" />
+            </RelativeLayout>
+        </LinearLayout>
+    </com.appxy.views.MyShadoContainer>
+</RelativeLayout>

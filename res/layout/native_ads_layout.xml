@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.gms.ads.formats.NativeContentAdView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/white" android:id="@id/native_ads_textview_useless" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginLeft="8.0dip" android:text="@string/folders" />
+        <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.google.android.gms.ads.formats.MediaView android:layout_gravity="center_horizontal" android:id="@id/native_ads_media" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="50.0dip" />
+            <RelativeLayout android:layout_gravity="center_horizontal" android:background="#cc2a343e" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_alignParentBottom="true">
+                <TextView android:textSize="15.0sp" android:textColor="@color/white" android:id="@id/native_ads_textview1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="6.0dip" android:text="@string/yes" android:maxEms="1" android:singleLine="true" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:layout_marginBottom="6.0dip" android:layout_alignParentBottom="true">
+                    <TextView android:textSize="13.0sp" android:textColor="#80ffffff" android:id="@id/native_ads_textview2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/yes" android:layout_weight="1.0" />
+                    <TextView android:textSize="13.0sp" android:textColor="#80ffffff" android:gravity="right" android:layout_gravity="right" android:id="@id/native_ads_textview3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="@string/yes" android:layout_weight="1.0" />
+                </LinearLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</com.google.android.gms.ads.formats.NativeContentAdView>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.Toolbar android:id="@id/more_process_toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" android:elevation="10.0dip" app:contentInsetStart="0.0dip" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="?toolbartheme"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <RelativeLayout android:id="@id/moreprocess_rl" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="56.0dip">
+            <EditText android:textSize="18.0sp" android:textColor="?textcolorwhite" android:textColorHint="?textcolorwhite" android:gravity="center_vertical" android:id="@id/moreprocess_text5" android:background="@null" android:paddingLeft="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/nothanks" android:singleLine="true" android:layout_toLeftOf="@id/moreprocess_text_delete" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:inputType="text" android:textCursorDrawable="@null" />
+            <ImageView android:id="@id/moreprocess_text_delete" android:background="?actionBarItemBackground" android:padding="10.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="1.0dip" android:src="@drawable/cancel_round" android:layout_toLeftOf="@id/moreprocess_xian" android:layout_centerVertical="true" android:contentDescription="@string/desc" />
+            <TextView android:id="@id/moreprocess_xian" android:background="@color/actionxian" android:layout_width="1.0dip" android:layout_height="30.0dip" android:layout_toLeftOf="@id/moreprocess_save" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/moreprocess_save" android:background="?actionBarItemBackground" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/save" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/desc" />
+            <TextView android:background="@drawable/editback" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="50.0dip" android:layout_marginBottom="4.0dip" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <com.appxy.drawViews.MoreDragGridView android:id="@id/more_drag_grid" android:background="?backtheme" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="#00000000" android:stretchMode="spacingWidthUniform" android:columnWidth="120.0dip" />
+</LinearLayout>

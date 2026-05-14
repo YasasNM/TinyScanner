@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?backtheme" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.Toolbar android:theme="?toolbartheme" android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" android:elevation="10.0dip" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <RelativeLayout android:id="@id/mian_search_relativelayout" android:background="?colorPrimary" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_alignParentTop="true">
+            <EditText android:textSize="18.0sp" android:textColor="?textcolorwhite" android:gravity="center_vertical" android:id="@id/main_edittext" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/search" android:singleLine="true" android:layout_toLeftOf="@id/main_edittext_delete_imageview" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:inputType="text" android:textCursorDrawable="@null" />
+            <ImageView android:id="@id/main_edittext_delete_imageview" android:background="?actionBarItemBackground" android:padding="10.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="1.0dip" android:src="@drawable/ic_action_cancel" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/desc" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/main_onlongclick_relativelayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="56.0dip">
+            <ImageView android:id="@id/mainback2" android:background="?actionBarItemBackground" android:padding="10.0dip" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/save" android:layout_centerVertical="true" android:contentDescription="@string/desc" />
+            <LinearLayout android:orientation="vertical" android:id="@id/selectline" android:background="@color/actionxian" android:layout_width="1.0px" android:layout_height="20.0dip" android:layout_toRightOf="@id/mainback2" android:layout_centerVertical="true" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/select_lin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/selectline" android:layout_centerVertical="true">
+                <ImageView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/selectiv" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:src="@drawable/main_select" />
+                <TextView android:textSize="16.0sp" android:textColor="?textcolorwhite" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/selecttext" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/allsel" />
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar> > <RelativeLayout android:id="@id/mainactivity_layout1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/mian_adslayout" android:layout_below="@id/toolbar">
+        <RelativeLayout android:id="@id/googlegg" android:background="@drawable/main_upgrade_back" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/ggimage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:src="@drawable/upgrage_iv" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:contentDescription="@null" />
+            <TextView android:textSize="20.0sp" android:textColor="?textcolorwhite" android:gravity="center" android:id="@id/ggprice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="@string/upgradetopreiumplan" android:layout_toRightOf="@id/ggimage" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/iapgo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:src="@drawable/upgradego" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@null" />
+        </RelativeLayout>
+        <GridView android:id="@id/main_grid" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@android:color/transparent" android:stretchMode="spacingWidthUniform" android:layout_below="@id/googlegg" />
+        <ListView android:id="@id/main_list" android:background="#00ffffff" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="#00000000" android:divider="@null" android:layout_below="@id/googlegg" />
+        <RelativeLayout android:id="@id/main_camera_gallery_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <ImageView android:id="@id/main_camera" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/maincamera_selector" android:contentDescription="@string/desc" />
+            <ImageView android:id="@id/main_gallery" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/maingallery_selector" android:layout_toRightOf="@id/main_camera" android:contentDescription="@string/desc" />
+            <LinearLayout android:orientation="horizontal" android:background="@color/white" android:layout_width="1.0px" android:layout_height="20.0dip" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <ProgressBar android:id="@id/main_progreebar" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <RelativeLayout android:orientation="vertical" android:id="@id/faxlink_layout" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:background="@drawable/fax_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="30.0dip" android:layout_centerHorizontal="true" android:contentDescription="@null" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="30.0dip" android:layout_alignParentBottom="true">
+            <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:gravity="center" android:id="@id/faxlink_dismisstext" android:background="@drawable/faxlink_dismissselector" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </RelativeLayout>
+            <RelativeLayout android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:gravity="center" android:id="@id/faxlink_downloadtext" android:background="@drawable/faxlink_downloadselector" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/mian_adslayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</RelativeLayout>

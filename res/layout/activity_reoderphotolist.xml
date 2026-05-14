@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?backtheme" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fab="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:id="@id/select_listphoto_toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" android:elevation="4.0dip" app:contentInsetStart="0.0dip" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="?toolbartheme"
+          xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />
+        <com.appxy.drawViews.DragGridView2 android:id="@id/select_listphoto_grid" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="#00000000" android:stretchMode="spacingWidthUniform" android:layout_below="@id/select_listphoto_toolbar" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/reolder_longpress_relativelayout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:background="@color/actionxian" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.7" />
+        <ImageView android:id="@id/reolder_longpress_imageview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="15.0dip" android:src="@drawable/reolder_sort_longlist" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/white" android:id="@id/reolder_longpress_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="90.0dip" android:text="@string/longpressanddragsortlist" android:layout_centerHorizontal="true" />
+        <Button android:id="@id/reolder_longpress_gotit_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip" android:text="@string/gotit" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</RelativeLayout>

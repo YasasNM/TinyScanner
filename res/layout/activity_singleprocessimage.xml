@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/whitebackcolor" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/more_singleprocessimage_toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" android:elevation="10.0dip" app:contentInsetStart="0.0dip" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="?toolbartheme"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />
+    <RelativeLayout android:id="@id/singleprocessimage_process_relativelayout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/more_singleprocessimage_toolbar">
+        <it.sephiroth.android.library.imagezoom.ImageViewTouch android:id="@id/singleprocessimage_process_image" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="-5.0dip" android:scaleType="matrix" android:layout_above="@id/bottom_rl1" android:layout_alignParentTop="true" />
+        <com.appxy.views.MyShadoContainer android:id="@id/bottom_rl1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="-5.0dip" android:layout_marginRight="-5.0dip" android:layout_marginBottom="-5.0dip" android:layout_alignParentBottom="true" app:containerCornerRadius="5.0dip" app:containerDeltaLength="5.0dip" app:containerShadowRadius="5.0dip" app:enable="true">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:id="@id/singleprocessimage_bw_layout" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_above="@id/singleprocessimage_test_layout">
+                    <LinearLayout android:orientation="horizontal" android:id="@id/singleprocessimage_picturelayout" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                        <ImageView android:id="@id/singleprocessimage_selectpicture" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/process_photo_sel" android:contentDescription="@string/desc" />
+                        <ImageView android:id="@id/singleprocessimage_selectgrayscale" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:src="@drawable/process_gray" android:contentDescription="@string/desc" />
+                    </LinearLayout>
+                    <com.appxy.views.MyFilterView android:id="@id/filterview" android:background="@color/alphawhiteall" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_marginLeft="50.0dip" android:layout_marginRight="50.0dip" android:layout_marginBottom="80.0dip" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <TextView android:background="?linecolor" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_above="@id/singleprocessimage_test_layout" />
+                <LinearLayout android:id="@id/singleprocessimage_test_layout" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_alignParentBottom="true">
+                    <RelativeLayout android:id="@id/process_crop_rl" android:background="?selectableItemBackground" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <ImageView android:id="@id/process_crop" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/crop" android:layout_centerInParent="true" android:contentDescription="@string/desc" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/process_color_rl" android:background="?selectableItemBackground" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <ImageView android:id="@id/singleprocessimage_process_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/color" android:layout_centerInParent="true" android:contentDescription="@string/desc" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/process_bw_rl" android:background="?selectableItemBackground" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <ImageView android:id="@id/singleprocessimage_process_bw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bw" android:layout_centerInParent="true" android:contentDescription="@string/desc" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/process_gray_rl" android:background="?selectableItemBackground" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <ImageView android:id="@id/singleprocessimage_process_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/picture" android:layout_centerInParent="true" android:contentDescription="@string/desc" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/process_save_rl" android:background="?selectableItemBackground" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/save" android:layout_centerInParent="true" android:contentDescription="@string/desc" />
+                    </RelativeLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </com.appxy.views.MyShadoContainer>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/singleprocessimage_crop_relativelayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="56.0dip">
+            <RelativeLayout android:id="@id/size_rl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <TextView android:textSize="18.0sp" android:textColor="?textcolorwhite" android:id="@id/singleprocessimage_detect_sizeText" android:paddingLeft="15.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:text="@string/a4" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:src="@drawable/size_down" android:layout_toRightOf="@id/singleprocessimage_detect_sizeText" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/singleprocessimage_detect_image_layout" android:background="@color/whitebackcolor" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="56.0dip" android:layout_marginBottom="56.0dip" />
+        <com.appxy.views.MyShadoContainer android:id="@id/bottom_rl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="-5.0dip" android:layout_marginRight="-5.0dip" android:layout_marginBottom="-5.0dip" android:layout_alignParentBottom="true" app:containerCornerRadius="5.0dip" app:containerDeltaLength="5.0dip" app:containerShadowRadius="5.0dip" app:enable="true">
+            <LinearLayout android:orientation="horizontal" android:id="@id/detect_layout" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_alignParentBottom="true">
+                <ImageView android:id="@id/singleprocessimage_detect_cancel" android:background="?android:selectableItemBackground" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/cancel" android:layout_weight="1.0" android:layout_centerVertical="true" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/detect_rotateleft" android:background="?android:selectableItemBackground" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/imagerorateleft" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/detect_rotateright" android:background="?android:selectableItemBackground" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/imagerorateright" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/singleprocessimage_detect_full" android:background="?android:selectableItemBackground" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/full_open" android:layout_weight="1.0" />
+                <ImageView android:id="@id/singleprocessimage_detect_save" android:background="?android:selectableItemBackground" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/save" android:layout_weight="1.0" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </LinearLayout>
+        </com.appxy.views.MyShadoContainer>
+    </RelativeLayout>
+</RelativeLayout>

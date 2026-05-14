@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/backupdetail_changetogoogledrive" android:orderInCategory="100" android:title="@string/changetogoogledrive" app:showAsAction="never" />
+    <item android:id="@id/backupdetail_changetodropbox" android:orderInCategory="100" android:title="@string/changetodropbox" app:showAsAction="never" />
+    <item android:id="@id/backupdetail_changetoonedrive" android:orderInCategory="100" android:title="@string/changetoonedrive" app:showAsAction="never" />
+    <item android:id="@id/backupdetail_changetothisdevice" android:orderInCategory="100" android:title="@string/changetothisdevice" app:showAsAction="never" />
+    <item android:id="@id/backupdetail_changetologout" android:orderInCategory="100" android:title="@string/logout" app:showAsAction="never" />
+</menu>

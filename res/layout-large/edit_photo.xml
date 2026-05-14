@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/editphoto_toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" android:elevation="10.0dip" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="?toolbartheme"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <RelativeLayout android:id="@id/title_rl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="18.0sp" android:textColor="?textcolorwhite" android:gravity="left" android:id="@id/edit_photo_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="New Document" android:singleLine="true" />
+            <TextView android:textSize="12.0sp" android:textColor="?textcolorwhite" android:gravity="left" android:layout_gravity="center" android:id="@id/edit_photo_name_length" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12.19K" android:layout_below="@id/edit_photo_name" />
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <com.appxy.adpter.MyViewPager android:id="@id/edit_photo_viewpagger" android:background="?backtheme" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="56.0dip" android:layout_below="@id/editphoto_toolbar" android:layout_alignParentBottom="true" />
+    <ProgressBar android:id="@id/edit_photo_pb" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <RelativeLayout android:id="@id/editphoto_camera_relativelayout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="25.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/edit_photo_takephoto" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/maincamera_selector" android:contentDescription="@string/desc" />
+        <ImageView android:id="@id/edit_photo_gallery" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/maingallery_selector" android:layout_toRightOf="@id/edit_photo_takephoto" android:contentDescription="@string/desc" />
+        <LinearLayout android:orientation="horizontal" android:background="@color/white" android:layout_width="1.0px" android:layout_height="20.0dip" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/edit_photo_layout2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <TextView android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/pages_tv" android:background="@drawable/process_size_backgroud" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="1/1" />
+        <com.appxy.views.MyShadoContainer android:id="@id/bottom_rl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="-5.0dip" android:layout_marginRight="-5.0dip" android:layout_marginBottom="-5.0dip" android:layout_alignParentBottom="true" app:containerCornerRadius="5.0dip" app:containerDeltaLength="5.0dip" app:containerShadowRadius="5.0dip" app:enable="true">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:background="?linecolor" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+                <LinearLayout android:orientation="horizontal" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="56.0dip" android:baselineAligned="false">
+                    <RelativeLayout android:id="@id/edit_addphoto" android:background="?selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/edit_addnew" android:layout_centerInParent="true" android:layout_centerHorizontal="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/edit_photo_readocr" android:background="?selectableItemBackground" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/edit_readocr" android:layout_centerHorizontal="true" android:contentDescription="@string/desc" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/edit_photo_ocr" android:background="?selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <ImageView android:id="@id/edit_ocr_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/edit_ocr" android:layout_centerInParent="true" android:contentDescription="@string/desc" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/edit_add_signature" android:background="?selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/signature" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:contentDescription="@string/desc" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/edit_photo_share" android:background="?selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0.0dip" android:src="@drawable/ic_action_share1" android:layout_centerInParent="true" android:contentDescription="@string/desc" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/edit_photo_delete" android:background="?selectableItemBackground" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0.0dip" android:src="@drawable/delete" android:layout_centerInParent="true" android:contentDescription="@string/desc" />
+                    </RelativeLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </com.appxy.views.MyShadoContainer>
+    </LinearLayout>
+    <com.appxy.views.AnimatingRelativeLayout android:id="@id/edit_photo_pop" android:background="#cc21456d" android:layout_width="325.0dip" android:layout_height="fill_parent" android:layout_below="@id/editphoto_toolbar" android:layout_alignParentRight="true">
+        <ImageView android:id="@id/edit_photo_draglist_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:src="@drawable/edittext2" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:contentDescription="@string/desc" />
+        <LinearLayout android:orientation="vertical" android:id="@id/edit_photo_draglist_ll" android:background="#ffeff0f2" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_below="@id/edit_photo_draglist_text" />
+        <com.appxy.drawViews.DragListView android:id="@id/edit_photo_draglist" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="#00000000" android:divider="@null" android:layout_below="@id/edit_photo_draglist_ll" />
+    </com.appxy.views.AnimatingRelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,151 @@
+.class final Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;
+.super Ljava/util/AbstractList;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;->getGrayList()Ljava/util/List;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x10
+    name = "GrayList"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/util/AbstractList<",
+        "Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;
+
+
+# direct methods
+.method constructor <init>(Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;)V
+    .locals 0
+
+    iput-object p1, p0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;->this$0:Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;
+
+    invoke-direct {p0}, Ljava/util/AbstractList;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic add(ILjava/lang/Object;)V
+    .locals 0
+
+    check-cast p2, Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;
+
+    invoke-virtual {p0, p1, p2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;->add(ILorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;)V
+
+    return-void
+.end method
+
+.method public add(ILorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;)V
+    .locals 1
+
+    iget-object v0, p0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;->this$0:Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;
+
+    invoke-virtual {v0, p1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;->insertNewGray(I)Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;
+
+    move-result-object p1
+
+    invoke-interface {p1, p2}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    return-void
+.end method
+
+.method public bridge synthetic get(I)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0, p1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;->get(I)Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public get(I)Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;
+    .locals 1
+
+    iget-object v0, p0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;->this$0:Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;
+
+    invoke-virtual {v0, p1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;->getGrayArray(I)Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public bridge synthetic remove(I)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0, p1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;->remove(I)Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public remove(I)Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;
+    .locals 2
+
+    iget-object v0, p0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;->this$0:Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;
+
+    invoke-virtual {v0, p1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;->getGrayArray(I)Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;->this$0:Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;
+
+    invoke-virtual {v1, p1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;->removeGray(I)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic set(ILjava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p2, Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;
+
+    invoke-virtual {p0, p1, p2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;->set(ILorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;)Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public set(ILorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;)Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;
+    .locals 2
+
+    iget-object v0, p0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;->this$0:Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;
+
+    invoke-virtual {v0, p1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;->getGrayArray(I)Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;->this$0:Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;
+
+    invoke-virtual {v1, p1, p2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;->setGrayArray(ILorg/openxmlformats/schemas/drawingml/x2006/main/CTGrayscaleTransform;)V
+
+    return-object v0
+.end method
+
+.method public size()I
+    .locals 1
+
+    iget-object v0, p0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl$1GrayList;->this$0:Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;
+
+    invoke-virtual {v0}, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTScRgbColorImpl;->sizeOfGrayArray()I
+
+    move-result v0
+
+    return v0
+.end method

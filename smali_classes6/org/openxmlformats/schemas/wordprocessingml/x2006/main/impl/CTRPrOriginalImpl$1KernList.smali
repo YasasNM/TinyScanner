@@ -1,0 +1,151 @@
+.class final Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;
+.super Ljava/util/AbstractList;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;->getKernList()Ljava/util/List;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x10
+    name = "KernList"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/util/AbstractList<",
+        "Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;
+
+
+# direct methods
+.method constructor <init>(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;)V
+    .locals 0
+
+    iput-object p1, p0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;->this$0:Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;
+
+    invoke-direct {p0}, Ljava/util/AbstractList;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic add(ILjava/lang/Object;)V
+    .locals 0
+
+    check-cast p2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;
+
+    invoke-virtual {p0, p1, p2}, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;->add(ILorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;)V
+
+    return-void
+.end method
+
+.method public add(ILorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;)V
+    .locals 1
+
+    iget-object v0, p0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;->this$0:Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;
+
+    invoke-virtual {v0, p1}, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;->insertNewKern(I)Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;
+
+    move-result-object p1
+
+    invoke-interface {p1, p2}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    return-void
+.end method
+
+.method public bridge synthetic get(I)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0, p1}, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;->get(I)Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public get(I)Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;
+    .locals 1
+
+    iget-object v0, p0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;->this$0:Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;
+
+    invoke-virtual {v0, p1}, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;->getKernArray(I)Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public bridge synthetic remove(I)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0, p1}, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;->remove(I)Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public remove(I)Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;
+    .locals 2
+
+    iget-object v0, p0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;->this$0:Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;
+
+    invoke-virtual {v0, p1}, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;->getKernArray(I)Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;->this$0:Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;
+
+    invoke-virtual {v1, p1}, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;->removeKern(I)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic set(ILjava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;
+
+    invoke-virtual {p0, p1, p2}, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;->set(ILorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;)Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public set(ILorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;)Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;
+    .locals 2
+
+    iget-object v0, p0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;->this$0:Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;
+
+    invoke-virtual {v0, p1}, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;->getKernArray(I)Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;->this$0:Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;
+
+    invoke-virtual {v1, p1, p2}, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;->setKernArray(ILorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTHpsMeasure;)V
+
+    return-object v0
+.end method
+
+.method public size()I
+    .locals 1
+
+    iget-object v0, p0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl$1KernList;->this$0:Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;
+
+    invoke-virtual {v0}, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTRPrOriginalImpl;->sizeOfKernArray()I
+
+    move-result v0
+
+    return v0
+.end method

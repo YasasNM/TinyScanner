@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/list_show" android:id="@id/action_edit_photo_list" android:orderInCategory="90" android:title="List" app:showAsAction="always" />
+    <item android:icon="@drawable/crop" android:id="@id/action_edit_photo_crop" android:orderInCategory="90" android:title="Crop" app:showAsAction="always" />
+    <item android:icon="@drawable/crop" android:id="@id/action_edit_photo_reedit" android:orderInCategory="90" android:title="@string/redit" app:showAsAction="never" />
+    <item android:icon="@drawable/crop" android:id="@id/action_edit_photo_rename" android:orderInCategory="90" android:title="@string/rename" app:showAsAction="never" />
+    <item android:icon="@drawable/crop" android:id="@id/action_edit_photo_reorder" android:orderInCategory="90" android:title="@string/reoder" app:showAsAction="never" />
+    <item android:id="@id/action_edit_photo_delete" android:orderInCategory="90" android:title="@string/deletepage" app:showAsAction="never" />
+    <item android:id="@id/action_edit_photo_sharethispage" android:orderInCategory="90" android:title="@string/sharethispage" app:showAsAction="never" />
+</menu>

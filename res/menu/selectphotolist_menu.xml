@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/action_selectphoto_list_rename" android:orderInCategory="90" android:title="@string/rename" app:showAsAction="never" />
+    <item android:id="@id/action_selectphoto_list_reoder" android:orderInCategory="90" android:title="@string/reoder" app:showAsAction="never" />
+    <item android:id="@id/action_selectphoto_list_delete" android:orderInCategory="90" android:title="@string/delete" app:showAsAction="never" />
+    <item android:id="@id/action_selectphoto_list_select" android:orderInCategory="90" android:title="@string/select1" app:showAsAction="always" />
+    <item android:id="@id/action_selectphoto_list_selectedall" android:orderInCategory="90" android:title="@string/selectall" app:showAsAction="always" />
+    <item android:icon="@drawable/select_button" android:id="@id/action_selectphoto_list_selected_pad" android:orderInCategory="90" android:title="@string/select" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_share1" android:id="@id/action_selectphoto_list_share_pad" android:orderInCategory="90" android:title="" app:showAsAction="always" />
+    <item android:icon="@drawable/more_delete" android:id="@id/action_selectphoto_list_delete_pad" android:orderInCategory="90" android:title="" app:showAsAction="always" />
+    <item android:icon="@drawable/moveto" android:id="@id/action_selectphoto_list_moveto_pad" android:orderInCategory="90" android:title="" app:showAsAction="always" />
+    <item android:icon="@drawable/copyto" android:id="@id/action_selectphoto_list_copyto_pad" android:orderInCategory="90" android:title="" app:showAsAction="always" />
+</menu>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="my_file" path="." />
+    <external-path name="files_root" path="Android/data/com.appxy.tinyscanner/" />
+    <external-path name="external_storage_root" path="." />
+    <external-files-path name="my_external_file" path="/" />
+    <external-media-path name="my_external_media" path="." />
+    <cache-path name="my_cache" path="." />
+    <external-cache-path name="my_external_cache" path="." />
+    <cache-path name="my_cache" path="." />
+</paths>

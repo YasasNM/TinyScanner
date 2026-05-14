@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="file_size_text">
+        <item>Besar</item>
+        <item>Sedang</item>
+        <item>Kecil</item>
+    </string-array>
+</resources>

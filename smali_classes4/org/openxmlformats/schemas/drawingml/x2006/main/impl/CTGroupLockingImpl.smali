@@ -1,0 +1,2345 @@
+.class public Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;
+.super Lorg/apache/xmlbeans/impl/values/XmlComplexContentImpl;
+
+# interfaces
+.implements Lorg/openxmlformats/schemas/drawingml/x2006/main/CTGroupLocking;
+
+
+# static fields
+.field private static final EXTLST$0:Lf/b/a/b;
+
+.field private static final NOCHANGEASPECT$10:Lf/b/a/b;
+
+.field private static final NOGRP$2:Lf/b/a/b;
+
+.field private static final NOMOVE$12:Lf/b/a/b;
+
+.field private static final NORESIZE$14:Lf/b/a/b;
+
+.field private static final NOROT$8:Lf/b/a/b;
+
+.field private static final NOSELECT$6:Lf/b/a/b;
+
+.field private static final NOUNGRP$4:Lf/b/a/b;
+
+.field private static final serialVersionUID:J = 0x1L
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v1, "http://schemas.openxmlformats.org/drawingml/2006/main"
+
+    const-string v2, "extLst"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->EXTLST$0:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v1, ""
+
+    const-string v2, "noGrp"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOGRP$2:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "noUngrp"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOUNGRP$4:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "noSelect"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOSELECT$6:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "noRot"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOROT$8:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "noChangeAspect"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOCHANGEASPECT$10:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "noMove"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOMOVE$12:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "noResize"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NORESIZE$14:Lf/b/a/b;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lorg/apache/xmlbeans/SchemaType;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lorg/apache/xmlbeans/impl/values/XmlComplexContentImpl;-><init>(Lorg/apache/xmlbeans/SchemaType;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public addNewExtLst()Lorg/openxmlformats/schemas/drawingml/x2006/main/CTOfficeArtExtensionList;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->EXTLST$0:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_element_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/CTOfficeArtExtensionList;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getExtLst()Lorg/openxmlformats/schemas/drawingml/x2006/main/CTOfficeArtExtensionList;
+    .locals 4
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->EXTLST$0:Lf/b/a/b;
+
+    const/4 v3, 0x0
+
+    invoke-interface {v1, v2, v3}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_element_user(Lf/b/a/b;I)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/CTOfficeArtExtensionList;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getNoChangeAspect()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOCHANGEASPECT$10:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    if-nez v1, :cond_1
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return v1
+
+    :cond_1
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getBooleanValue()Z
+
+    move-result v1
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getNoGrp()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOGRP$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    if-nez v1, :cond_1
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return v1
+
+    :cond_1
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getBooleanValue()Z
+
+    move-result v1
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getNoMove()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOMOVE$12:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    if-nez v1, :cond_1
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return v1
+
+    :cond_1
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getBooleanValue()Z
+
+    move-result v1
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getNoResize()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NORESIZE$14:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    if-nez v1, :cond_1
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return v1
+
+    :cond_1
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getBooleanValue()Z
+
+    move-result v1
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getNoRot()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOROT$8:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    if-nez v1, :cond_1
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return v1
+
+    :cond_1
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getBooleanValue()Z
+
+    move-result v1
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getNoSelect()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOSELECT$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    if-nez v1, :cond_1
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return v1
+
+    :cond_1
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getBooleanValue()Z
+
+    move-result v1
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getNoUngrp()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOUNGRP$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    if-nez v1, :cond_1
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return v1
+
+    :cond_1
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getBooleanValue()Z
+
+    move-result v1
+
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetExtLst()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->EXTLST$0:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->count_elements(Lf/b/a/b;)I
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetNoChangeAspect()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOCHANGEASPECT$10:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetNoGrp()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOGRP$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetNoMove()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOMOVE$12:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetNoResize()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NORESIZE$14:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetNoRot()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOROT$8:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetNoSelect()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOSELECT$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetNoUngrp()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOUNGRP$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public setExtLst(Lorg/openxmlformats/schemas/drawingml/x2006/main/CTOfficeArtExtensionList;)V
+    .locals 3
+
+    sget-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->EXTLST$0:Lf/b/a/b;
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p0, p1, v0, v1, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->generatedSetterHelperImpl(Lorg/apache/xmlbeans/XmlObject;Lf/b/a/b;IS)Lorg/apache/xmlbeans/XmlObject;
+
+    return-void
+.end method
+
+.method public setNoChangeAspect(Z)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOCHANGEASPECT$10:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setBooleanValue(Z)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setNoGrp(Z)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOGRP$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setBooleanValue(Z)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setNoMove(Z)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOMOVE$12:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setBooleanValue(Z)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setNoResize(Z)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NORESIZE$14:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setBooleanValue(Z)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setNoRot(Z)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOROT$8:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setBooleanValue(Z)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setNoSelect(Z)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOSELECT$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setBooleanValue(Z)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setNoUngrp(Z)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOUNGRP$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setBooleanValue(Z)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public unsetExtLst()V
+    .locals 4
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->EXTLST$0:Lf/b/a/b;
+
+    const/4 v3, 0x0
+
+    invoke-interface {v1, v2, v3}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_element(Lf/b/a/b;I)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetNoChangeAspect()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOCHANGEASPECT$10:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetNoGrp()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOGRP$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetNoMove()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOMOVE$12:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetNoResize()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NORESIZE$14:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetNoRot()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOROT$8:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetNoSelect()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOSELECT$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetNoUngrp()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOUNGRP$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetNoChangeAspect()Lorg/apache/xmlbeans/XmlBoolean;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOCHANGEASPECT$10:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetNoGrp()Lorg/apache/xmlbeans/XmlBoolean;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOGRP$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetNoMove()Lorg/apache/xmlbeans/XmlBoolean;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOMOVE$12:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetNoResize()Lorg/apache/xmlbeans/XmlBoolean;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NORESIZE$14:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetNoRot()Lorg/apache/xmlbeans/XmlBoolean;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOROT$8:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetNoSelect()Lorg/apache/xmlbeans/XmlBoolean;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOSELECT$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetNoUngrp()Lorg/apache/xmlbeans/XmlBoolean;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOUNGRP$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0, v2}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_default_attribute_value(Lf/b/a/b;)Lorg/apache/xmlbeans/XmlAnySimpleType;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xsetNoChangeAspect(Lorg/apache/xmlbeans/XmlBoolean;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOCHANGEASPECT$10:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetNoGrp(Lorg/apache/xmlbeans/XmlBoolean;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOGRP$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetNoMove(Lorg/apache/xmlbeans/XmlBoolean;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOMOVE$12:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetNoResize(Lorg/apache/xmlbeans/XmlBoolean;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NORESIZE$14:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetNoRot(Lorg/apache/xmlbeans/XmlBoolean;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOROT$8:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetNoSelect(Lorg/apache/xmlbeans/XmlBoolean;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOSELECT$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetNoUngrp(Lorg/apache/xmlbeans/XmlBoolean;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/impl/CTGroupLockingImpl;->NOUNGRP$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBoolean;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method

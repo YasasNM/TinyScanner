@@ -1,0 +1,23 @@
+.class public Lcom/itextpdf/text/pdf/PdfXConformanceException;
+.super Lcom/itextpdf/text/pdf/PdfIsoConformanceException;
+.source "PdfXConformanceException.java"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/itextpdf/text/pdf/PdfIsoConformanceException;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0, p1}, Lcom/itextpdf/text/pdf/PdfIsoConformanceException;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method

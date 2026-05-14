@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="33" android:compileSdkVersionCodename="13" package="com.appxy.tinyscanner" platformBuildVersionCode="33" platformBuildVersionName="13">
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:name="android.permission.FLASHLIGHT"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND_MULTIPLE"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS"/>
+    <uses-permission android:name="com.sony.mobile.permission.SYSTEM_UI_VISIBILITY_EXTENSION"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:largeHeap="true" android:name="com.appxy.tinyscanfree.MyApplication" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/ScannerTheme">
+        <provider android:authorities="com.appxy.tinyscanner.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <activity android:exported="true" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.appxy.tinyscanfree.Activity_Start" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="false" android:name="com.appxy.service.MyService">
+            <intent-filter>
+                <action android:name="com.appxy.tools.MyService"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_NewPadCamera" android:screenOrientation="landscape"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.AutoCameraPadActivity" android:screenOrientation="landscape"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_PadCamera" android:screenOrientation="landscape"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_CameraPreview" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.AutoCameraActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_NewCamera" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_CameraTest" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.ChooseSignatureImage"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:name="com.appxy.tinyscanfree.Activity_EditPhoto">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/pdf"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/pdf"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_OCRView" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_OCRTest" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_ListPhotos" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_Process"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:name="com.appxy.tinyscanfree.Activity_Detect">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="screenSize" android:name="com.appxy.tinyscanfree.Activity_Setting"/>
+        <activity android:configChanges="keyboardHidden|screenSize" android:name="com.appxy.tinyscanfree.Activity_Main" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|screenSize" android:exported="true" android:name="com.appxy.tinyscanfree.DocumentPickActivity" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.GET_CONTENT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/pdf"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|screenSize" android:name="com.appxy.tinyscanfree.Activity_FolderFile" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.appxy.tinyscanfree.Activity_Login" android:windowSoftInputMode="stateAlwaysVisible"/>
+        <activity android:name="com.appxy.tinyscanfree.Activity_SetPass" android:windowSoftInputMode="stateAlwaysVisible"/>
+        <activity android:name="com.appxy.tinyscanfree.Activity_ClosePass" android:windowSoftInputMode="stateAlwaysVisible"/>
+        <activity android:name="com.appxy.tinyscanfree.Activity_ResetPass" android:windowSoftInputMode="stateAlwaysVisible"/>
+        <activity android:name="com.appxy.tinyscanfree.Activity_HomeBack" android:windowSoftInputMode="stateAlwaysVisible"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_ChangePass"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_FaqTitle"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_SettingCloud"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_FaqContent"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_WifiHelp"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:exported="false" android:name="com.google.android.gms.ads.AdActivity" android:theme="@android:style/Theme.Translucent"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.LocalAlbum"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.LocalAlbumDetail"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:name="com.appxy.tinyscanfree.Activity_MoreProcess1" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_SingleProcessImage"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.ShowNativeAdsActivity"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_Jpeg_Signature"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_AllSignature"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_TextSignature" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_Edit_Signature"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_AddText"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_selectListPhotos" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.MoveCopyActivity" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_reoderListPhotos" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.PDFPreviewActivity" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <meta-data android:name="com.crashlytics.ApiKey" android:value="5396d094a6603764683087a0e2248c3bf6260141"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.AutoUpload.Backup_Detail_Actiivty"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.AutoUpload.AutoBackup_Actiivty"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_MoreApp"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.PrivacyPolicy_Page_Activity"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_SubTip" android:theme="@style/appdialogwhenlagre"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_IAP" android:parentActivityName="com.appxy.tinyscanfree.Activity_Main" android:theme="@style/appdialogwhenlagre"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.appxy.tinyscanfree.Activity_IAP3" android:theme="@style/appdialogwhenlagre"/>
+        <service android:exported="false" android:name="com.appxy.AutoUpload.BackUpZIPFileService"/>
+        <service android:exported="false" android:name="com.appxy.service.AwsService"/>
+        <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-2853676859073957~5591412622"/>
+        <receiver android:exported="false" android:name="com.appxy.notification.BackUpReceiver">
+            <intent-filter>
+                <action android:name="com.appxy.notification.BackUpReceiver"/>
+                <action android:name="backupnotification"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="keyboard|orientation" android:exported="true" android:launchMode="singleTask" android:name="com.dropbox.core.android.AuthActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="db-k1wbfbxfe5jqzsr"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="false" android:name="com.appxy.notification.NotificationService">
+            <intent-filter>
+                <action android:name="com.appxy.notification.NotificationService"/>
+            </intent-filter>
+        </service>
+        <receiver android:exported="false" android:name="com.appxy.notification.SaleRemindReceiver">
+            <intent-filter>
+                <action android:name="com.appxy.notification.SaleRemindReceiver"/>
+                <action android:name="saleremind"/>
+            </intent-filter>
+        </receiver>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:name="com.microsoft.aad.adal.AuthenticationActivity"/>
+        <provider android:authorities="com.appxy.tinyscanner.com.squareup.picasso" android:exported="false" android:name="com.squareup.picasso.PicassoProvider"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ml.vision.VisionRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ml.common.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.iid.Registrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <meta-data android:name="com.google.android.play.billingclient.version" android:value="4.0.0"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <provider android:authorities="com.appxy.tinyscanner.mobileadsinitprovider" android:exported="false" android:initOrder="100" android:name="com.google.android.gms.ads.MobileAdsInitProvider"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.ads.AdService"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.appxy.tinyscanner.firebaseinitprovider" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <meta-data android:name="com.android.dynamic.apk.fused.modules" android:value="base"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_STANDALONE_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="2"/>
+    </application>
+</manifest>

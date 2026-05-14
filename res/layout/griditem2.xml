@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="15.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/phtolist_gridview_draw_item_relativelayout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/listphoto_photo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:foreground="?android:selectableItemBackground" android:scaleType="fitXY" android:contentDescription="@string/desc" />
+        <TextView android:textColor="#ffffffff" android:id="@id/listphoto_text" android:background="@drawable/more_index_rectangle_kuang" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="@string/yes" android:layout_alignBottom="@id/listphoto_photo" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/listphoto_delete" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/delete_red" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:contentDescription="@string/desc" />
+    </RelativeLayout>
+</RelativeLayout>

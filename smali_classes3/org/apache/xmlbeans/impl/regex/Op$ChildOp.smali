@@ -1,0 +1,49 @@
+.class Lorg/apache/xmlbeans/impl/regex/Op$ChildOp;
+.super Lorg/apache/xmlbeans/impl/regex/Op;
+.source "Op.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/apache/xmlbeans/impl/regex/Op;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x8
+    name = "ChildOp"
+.end annotation
+
+
+# instance fields
+.field child:Lorg/apache/xmlbeans/impl/regex/Op;
+
+
+# direct methods
+.method constructor <init>(I)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Lorg/apache/xmlbeans/impl/regex/Op;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method getChild()Lorg/apache/xmlbeans/impl/regex/Op;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lorg/apache/xmlbeans/impl/regex/Op$ChildOp;->child:Lorg/apache/xmlbeans/impl/regex/Op;
+
+    return-object v0
+.end method
+
+.method setChild(Lorg/apache/xmlbeans/impl/regex/Op;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lorg/apache/xmlbeans/impl/regex/Op$ChildOp;->child:Lorg/apache/xmlbeans/impl/regex/Op;
+
+    return-void
+.end method

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/padsharelinearlayout1" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="23.0dip" android:layout_marginBottom="20.0dip">
+        <RelativeLayout android:id="@id/export_item_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+            <ImageView android:id="@id/export_item_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/onedriver" android:scaleType="fitXY" android:layout_centerHorizontal="true" android:contentDescription="@string/desc" />
+            <TextView android:textSize="16.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/export_item_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_below="@id/export_item_img" android:layout_centerHorizontal="true" />
+            <ImageView android:id="@id/export_item_pro" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/pro" android:scaleType="fitXY" android:layout_alignRight="@id/export_item_img" android:layout_alignParentTop="true" android:contentDescription="@string/desc" android:layout_alignEnd="@id/export_item_img" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RelativeLayout>
+</LinearLayout>

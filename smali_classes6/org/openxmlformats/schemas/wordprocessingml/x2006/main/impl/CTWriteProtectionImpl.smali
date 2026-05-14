@@ -1,0 +1,3742 @@
+.class public Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;
+.super Lorg/apache/xmlbeans/impl/values/XmlComplexContentImpl;
+
+# interfaces
+.implements Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/CTWriteProtection;
+
+
+# static fields
+.field private static final ALGIDEXT$14:Lf/b/a/b;
+
+.field private static final ALGIDEXTSOURCE$16:Lf/b/a/b;
+
+.field private static final CRYPTALGORITHMCLASS$4:Lf/b/a/b;
+
+.field private static final CRYPTALGORITHMSID$8:Lf/b/a/b;
+
+.field private static final CRYPTALGORITHMTYPE$6:Lf/b/a/b;
+
+.field private static final CRYPTPROVIDER$12:Lf/b/a/b;
+
+.field private static final CRYPTPROVIDERTYPE$2:Lf/b/a/b;
+
+.field private static final CRYPTPROVIDERTYPEEXT$18:Lf/b/a/b;
+
+.field private static final CRYPTPROVIDERTYPEEXTSOURCE$20:Lf/b/a/b;
+
+.field private static final CRYPTSPINCOUNT$10:Lf/b/a/b;
+
+.field private static final HASH$22:Lf/b/a/b;
+
+.field private static final RECOMMENDED$0:Lf/b/a/b;
+
+.field private static final SALT$24:Lf/b/a/b;
+
+.field private static final serialVersionUID:J = 0x1L
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v1, "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+
+    const-string v2, "recommended"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->RECOMMENDED$0:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "cryptProviderType"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPE$2:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "cryptAlgorithmClass"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMCLASS$4:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "cryptAlgorithmType"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMTYPE$6:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "cryptAlgorithmSid"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMSID$8:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "cryptSpinCount"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTSPINCOUNT$10:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "cryptProvider"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDER$12:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "algIdExt"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXT$14:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "algIdExtSource"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXTSOURCE$16:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "cryptProviderTypeExt"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXT$18:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "cryptProviderTypeExtSource"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXTSOURCE$20:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "hash"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->HASH$22:Lf/b/a/b;
+
+    new-instance v0, Lf/b/a/b;
+
+    const-string v2, "salt"
+
+    invoke-direct {v0, v1, v2}, Lf/b/a/b;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->SALT$24:Lf/b/a/b;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lorg/apache/xmlbeans/SchemaType;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lorg/apache/xmlbeans/impl/values/XmlComplexContentImpl;-><init>(Lorg/apache/xmlbeans/SchemaType;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getAlgIdExt()[B
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXT$14:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getByteArrayValue()[B
+
+    move-result-object v1
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getAlgIdExtSource()Ljava/lang/String;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXTSOURCE$16:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getStringValue()Ljava/lang/String;
+
+    move-result-object v1
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getCryptAlgorithmClass()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgClass$Enum;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMCLASS$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getEnumValue()Lorg/apache/xmlbeans/StringEnumAbstractBase;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgClass$Enum;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getCryptAlgorithmSid()Ljava/math/BigInteger;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMSID$8:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getBigIntegerValue()Ljava/math/BigInteger;
+
+    move-result-object v1
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getCryptAlgorithmType()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgType$Enum;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMTYPE$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getEnumValue()Lorg/apache/xmlbeans/StringEnumAbstractBase;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgType$Enum;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getCryptProvider()Ljava/lang/String;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDER$12:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getStringValue()Ljava/lang/String;
+
+    move-result-object v1
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getCryptProviderType()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STCryptProv$Enum;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPE$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getEnumValue()Lorg/apache/xmlbeans/StringEnumAbstractBase;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STCryptProv$Enum;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getCryptProviderTypeExt()[B
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXT$18:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getByteArrayValue()[B
+
+    move-result-object v1
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getCryptProviderTypeExtSource()Ljava/lang/String;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXTSOURCE$20:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getStringValue()Ljava/lang/String;
+
+    move-result-object v1
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getCryptSpinCount()Ljava/math/BigInteger;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTSPINCOUNT$10:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getBigIntegerValue()Ljava/math/BigInteger;
+
+    move-result-object v1
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getHash()[B
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->HASH$22:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getByteArrayValue()[B
+
+    move-result-object v1
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getRecommended()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STOnOff$Enum;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->RECOMMENDED$0:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getEnumValue()Lorg/apache/xmlbeans/StringEnumAbstractBase;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STOnOff$Enum;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public getSalt()[B
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->SALT$24:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    monitor-exit v0
+
+    return-object v1
+
+    :cond_0
+    invoke-interface {v1}, Lorg/apache/xmlbeans/SimpleValue;->getByteArrayValue()[B
+
+    move-result-object v1
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetAlgIdExt()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXT$14:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetAlgIdExtSource()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXTSOURCE$16:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetCryptAlgorithmClass()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMCLASS$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetCryptAlgorithmSid()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMSID$8:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetCryptAlgorithmType()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMTYPE$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetCryptProvider()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDER$12:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetCryptProviderType()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPE$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetCryptProviderTypeExt()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXT$18:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetCryptProviderTypeExtSource()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXTSOURCE$20:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetCryptSpinCount()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTSPINCOUNT$10:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetHash()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->HASH$22:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetRecommended()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->RECOMMENDED$0:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public isSetSalt()Z
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->SALT$24:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    monitor-exit v0
+
+    return v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public setAlgIdExt([B)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXT$14:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setByteArrayValue([B)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setAlgIdExtSource(Ljava/lang/String;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXTSOURCE$16:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setStringValue(Ljava/lang/String;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setCryptAlgorithmClass(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgClass$Enum;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMCLASS$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setEnumValue(Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setCryptAlgorithmSid(Ljava/math/BigInteger;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMSID$8:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setBigIntegerValue(Ljava/math/BigInteger;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setCryptAlgorithmType(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgType$Enum;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMTYPE$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setEnumValue(Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setCryptProvider(Ljava/lang/String;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDER$12:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setStringValue(Ljava/lang/String;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setCryptProviderType(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STCryptProv$Enum;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPE$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setEnumValue(Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setCryptProviderTypeExt([B)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXT$18:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setByteArrayValue([B)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setCryptProviderTypeExtSource(Ljava/lang/String;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXTSOURCE$20:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setStringValue(Ljava/lang/String;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setCryptSpinCount(Ljava/math/BigInteger;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTSPINCOUNT$10:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setBigIntegerValue(Ljava/math/BigInteger;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setHash([B)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->HASH$22:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setByteArrayValue([B)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setRecommended(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STOnOff$Enum;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->RECOMMENDED$0:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setEnumValue(Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public setSalt([B)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->SALT$24:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/SimpleValue;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/SimpleValue;->setByteArrayValue([B)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public unsetAlgIdExt()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXT$14:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetAlgIdExtSource()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXTSOURCE$16:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetCryptAlgorithmClass()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMCLASS$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetCryptAlgorithmSid()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMSID$8:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetCryptAlgorithmType()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMTYPE$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetCryptProvider()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDER$12:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetCryptProviderType()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPE$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetCryptProviderTypeExt()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXT$18:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetCryptProviderTypeExtSource()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXTSOURCE$20:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetCryptSpinCount()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTSPINCOUNT$10:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetHash()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->HASH$22:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetRecommended()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->RECOMMENDED$0:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public unsetSalt()V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->SALT$24:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->remove_attribute(Lf/b/a/b;)V
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetAlgIdExt()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STLongHexNumber;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXT$14:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STLongHexNumber;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetAlgIdExtSource()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXTSOURCE$16:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetCryptAlgorithmClass()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgClass;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMCLASS$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgClass;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetCryptAlgorithmSid()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STDecimalNumber;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMSID$8:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STDecimalNumber;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetCryptAlgorithmType()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgType;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMTYPE$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgType;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetCryptProvider()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDER$12:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetCryptProviderType()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STCryptProv;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPE$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STCryptProv;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetCryptProviderTypeExt()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STLongHexNumber;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXT$18:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STLongHexNumber;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetCryptProviderTypeExtSource()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXTSOURCE$20:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetCryptSpinCount()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STDecimalNumber;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTSPINCOUNT$10:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STDecimalNumber;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetHash()Lorg/apache/xmlbeans/XmlBase64Binary;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->HASH$22:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBase64Binary;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetRecommended()Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STOnOff;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->RECOMMENDED$0:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STOnOff;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xgetSalt()Lorg/apache/xmlbeans/XmlBase64Binary;
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->SALT$24:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBase64Binary;
+
+    monitor-exit v0
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v1
+.end method
+
+.method public xsetAlgIdExt(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STLongHexNumber;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXT$14:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STLongHexNumber;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STLongHexNumber;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetAlgIdExtSource(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->ALGIDEXTSOURCE$16:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetCryptAlgorithmClass(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgClass;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMCLASS$4:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgClass;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgClass;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetCryptAlgorithmSid(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STDecimalNumber;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMSID$8:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STDecimalNumber;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STDecimalNumber;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetCryptAlgorithmType(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgType;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTALGORITHMTYPE$6:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgType;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STAlgType;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetCryptProvider(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDER$12:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetCryptProviderType(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STCryptProv;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPE$2:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STCryptProv;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STCryptProv;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetCryptProviderTypeExt(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STLongHexNumber;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXT$18:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STLongHexNumber;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STLongHexNumber;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetCryptProviderTypeExtSource(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTPROVIDERTYPEEXTSOURCE$20:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STString;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetCryptSpinCount(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STDecimalNumber;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->CRYPTSPINCOUNT$10:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STDecimalNumber;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STDecimalNumber;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetHash(Lorg/apache/xmlbeans/XmlBase64Binary;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->HASH$22:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBase64Binary;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBase64Binary;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetRecommended(Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STOnOff;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->RECOMMENDED$0:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STOnOff;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/STOnOff;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method
+
+.method public xsetSalt(Lorg/apache/xmlbeans/XmlBase64Binary;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->monitor()Ljava/lang/Object;
+
+    move-result-object v0
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->check_orphaned()V
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    sget-object v2, Lorg/openxmlformats/schemas/wordprocessingml/x2006/main/impl/CTWriteProtectionImpl;->SALT$24:Lf/b/a/b;
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->find_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBase64Binary;
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lorg/apache/xmlbeans/impl/values/XmlObjectBase;->get_store()Lorg/apache/xmlbeans/impl/values/TypeStore;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2}, Lorg/apache/xmlbeans/impl/values/TypeStore;->add_attribute_user(Lf/b/a/b;)Lorg/apache/xmlbeans/impl/values/TypeStoreUser;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/apache/xmlbeans/XmlBase64Binary;
+
+    :cond_0
+    invoke-interface {v1, p1}, Lorg/apache/xmlbeans/XmlObject;->set(Lorg/apache/xmlbeans/XmlObject;)Lorg/apache/xmlbeans/XmlObject;
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p1
+.end method

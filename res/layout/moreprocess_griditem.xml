@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_gravity="center" android:paddingBottom="6.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/all_rl" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/moreprocess_relativelayout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.cardview.widget.CardView android:id="@id/image1_cd" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerVertical="true" app:cardBackgroundColor="?backtheme" app:cardCornerRadius="6.0dip" app:cardElevation="0.0dip">
+                <RelativeLayout android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/moreprocess_photo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:foreground="?android:selectableItemBackground" android:scaleType="centerCrop" android:layout_centerInParent="true" android:contentDescription="@string/desc" />
+                    <ProgressBar android:id="@id/moreprocess_progressbar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+            <ImageView android:id="@id/moreprocess_delete" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/delete_red" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:contentDescription="@string/desc" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/select_drag_item_relativelayout1" android:layout_width="fill_parent" android:layout_height="24.0dip" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:layout_below="@id/moreprocess_relativelayout" android:layout_alignParentBottom="true">
+            <TextView android:textSize="16.0sp" android:textColor="?textcolorwhite" android:gravity="center_vertical" android:id="@id/moreprocess_text" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="22.0dip" android:text="100" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

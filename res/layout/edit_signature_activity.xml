@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.Toolbar android:id="@id/edit_signature_toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" android:elevation="4.0dip" app:contentInsetStart="0.0dip" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="?toolbartheme"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />
+    <RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="57.0dip" android:layout_below="@id/edit_signature_toolbar">
+        <com.appxy.views.LinePathView android:id="@id/sign_view" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:id="@id/sign_showview" android:background="@color/white" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="57.0dip" android:layout_alignParentBottom="true">
+        <RelativeLayout android:background="@color/line" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="56.0dip">
+            <RelativeLayout android:id="@id/edit_signature_pen" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/edit_signature_pen_imageview" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/sign_pen1" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/edit_signature_pencil" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0" android:layout_toRightOf="@id/edit_signature_pen">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/edit_signature_pencil_imageview" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/sign_pen2_sel" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/edit_signature_picture" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0" android:layout_toRightOf="@id/edit_signature_pencil">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/edit_signature_picture_imageview" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/sign_image" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:background="@color/line" android:layout_width="1.0dip" android:layout_height="32.0dip" />
+            <RelativeLayout android:layout_width="200.0dip" android:layout_height="fill_parent" android:layout_centerInParent="true">
+                <RelativeLayout android:id="@id/edit_signature_color_small" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0" android:layout_toLeftOf="@id/edit_signature_color_medium">
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/edit_signature_color_small_imageview" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/sign_width1" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/edit_signature_color_medium" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0" android:layout_centerInParent="true">
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/edit_signature_color_medium_imageview" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/sign_width2_sel" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/edit_signature_color_large" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0" android:layout_toRightOf="@id/edit_signature_color_medium">
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/edit_signature_color_large_imageview" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/sign_width3" android:layout_centerInParent="true" />
+                </RelativeLayout>
+            </RelativeLayout>
+            <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:background="@color/line" android:layout_width="1.0dip" android:layout_height="32.0dip" />
+            <RelativeLayout android:id="@id/edit_signature_clear" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/edit_signature_clear_imageview" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/sign_clear" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>
